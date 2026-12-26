@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Counting What You Cannot See</title>
+<meta name="description" content="You spot a few numbered trams. How many does the city own? The same puzzle beat the spies in the Second World War.">
+<meta property="og:title" content="Counting What You Cannot See">
+<meta property="og:description" content="You spot a few numbered trams. How many does the city own? The same puzzle beat the spies in the Second World War.">
+<meta property="og:image" content="https://vadym-rogynskyi.github.io/counting-tanks/cover.jpg">
+<meta property="og:url" content="https://vadym-rogynskyi.github.io/counting-tanks/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#2A6F4E">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>Counting what you cannot see</h1><p>You arrive in a strange city. Its trams are numbered from 1 up. You stand at a stop and write down the numbers that go by. How many trams does the city own?</p><svg id="tr" viewBox="0 0 1200 330" role="img" aria-label="A street with a tram"></svg></header><div class="c"><div id="sl"></div><div class="b"><button id="sp">Wait for the next tram</button><label>Your guess<input type="number" id="gu" min="1" max="999"></label><button id="ck">Check with the depot</button><button id="nw">Take a train to another city</button></div><p id="ms" aria-live="polite"></p></div><section class="y"><h2>Think about the gaps</h2><p>There are at least as many trams as the highest number you saw. But it would be lucky to have seen the very last one, so there are probably a few more. How many more?</p><p>Look at the numbers you have. They split the line into gaps, and the average gap tells you how far past the biggest one the end probably is. So take the biggest, add the average gap below it. If you have seen k trams and the biggest is m, that is m plus m divided by k, minus one.</p><svg id="gp" viewBox="0 0 1100 210" role="img" aria-label="Numbers on a line"></svg><p id="gt" style="font-weight:600"></p></section><section class="w"><h2>Three ways to guess</h2><p>One: the biggest number you saw. Two: twice the average, since the middle should be halfway. Three: the gap rule. Send ten thousand travellers to a city with 250 trams, and see where their guesses land.</p><p><b>Trams each one sees: <span id="kn">5</span></b></p><input type="range" id="kr" min="2" max="25" value="5" aria-label="Trams seen"><br><button class="bt" id="ru" style="margin-top:14px">Send them again</button><svg id="hs" viewBox="0 0 1100 560" role="img" aria-label="Where each kind of guess lands"></svg></section><section class="r"><h2>It was tanks</h2><p>In the Second World War the Allies badly wanted to know how many tanks Germany was making. Spies and intercepted messages gave one set of numbers. A group of economists in London had another idea. Captured tanks had serial numbers on their gearboxes, and those had been given out in order.</p><p>They did the sum you have just done. After the war, the factory records were found.</p><table><tr><th>Month</th><th>Intelligence reports</th><th>Serial numbers</th><th>German records</th></tr><tr><td>June 1940</td><td>1,000</td><td>169</td><td>122</td></tr><tr><td>June 1941</td><td>1,550</td><td>244</td><td>271</td></tr><tr><td>August 1942</td><td>1,550</td><td>327</td><td>342</td></tr></table><p style="margin-top:20px">Tanks made in the month, from the published study by Richard Ruggles and Henry Brodie, 1947. The reports were five times too high or worse. The numbers on the gearboxes were close.</p></section><section><h2>Try your own</h2><p>Raffle tickets, taxi plates, race bibs, the edition number on a print. Type any you have seen, with spaces. It works when they are given out in order from 1 and you see them at random.</p><input id="sn" value="19 40 42 60" aria-label="Serial numbers"><p id="sr" aria-live="polite" style="font-weight:600;font-size:24px;margin-top:14px"></p><p style="margin-top:16px">And if you would rather nobody did this to you, do what careful companies do. Start your invoices at a strange number, and skip a few.</p></section>
+<script src="kit.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
